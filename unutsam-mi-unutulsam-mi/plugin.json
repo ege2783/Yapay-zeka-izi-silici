@@ -1,0 +1,15 @@
+{
+  "name": "unutsam-mi-unutulsam-mi",
+  "displayName": "Unutsam mı unutulsam mı",
+  "version": "1.2.0",
+  "description": "Türkçe metinlerdeki yapay zekâ izlerini ve TDK yazım hatalarını denetler, yazarken koruma kancasıyla uyarır ve anlamı koruyarak düzeltir.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "hsnsahinhsn (Antigravity uyarlaması)"
+  },
+  "suggestedPrompts": [
+    "/unutsam-mi-unutulsam-mi bu Türkçe metni denetle ve yapay zekâ izlerini düzelt",
+    "/unutsam-mi-unutulsam-mi aşağıdaki e-posta taslağını anlamını koruyarak doğal Türkçeye çevir",
+    "/unutsam-mi-unutulsam-mi çalışma alanındaki Türkçe Markdown belgelerini tara"
+  ]
+}

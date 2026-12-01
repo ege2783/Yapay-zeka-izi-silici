@@ -1,0 +1,41 @@
+{
+  "unutsam-mi-unutulsam-mi-yazim": {
+    "enabled": false,
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -m unutsam.kanca yazim_sonrasi || python -m unutsam.kanca yazim_sonrasi",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "python3 -m unutsam.kanca davet_sonrasi || python -m unutsam.kanca davet_sonrasi",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -m unutsam.kanca dur || python -m unutsam.kanca dur",
+        "timeout": 15
+      }
+    ]
+  },
+  "unutsam-mi-unutulsam-mi-yanit": {
+    "enabled": false,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -m unutsam.kanca yanit || python -m unutsam.kanca yanit",
+        "timeout": 15
+      }
+    ]
+  }
+}

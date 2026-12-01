@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "unutsam": {
+      "command": "python3",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/unutsam/mcp_sunucu.py"
+      ],
+      "cwd": "."
+    }
+  }
+}
